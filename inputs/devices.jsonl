@@ -19,3 +19,14 @@
 {"received": 261, "kind": "divert_ack", "source": "diverter", "data": {"parcel": "p10", "action": "d10", "route": "B", "observed": 259}}
 {"received": 280, "kind": "infer", "source": "edge-a", "data": {"id": "j1", "parcel": "p10", "frames": ["t32"], "label": "standard", "confidence": 0.98}}
 {"received": 285, "kind": "divert_ack", "source": "diverter", "data": {"parcel": "p11", "action": "d11", "route": "M", "observed": 264}}
+{"received": 302, "kind": "link", "source": "link", "data": {"bytes_per_ms": 10}}
+{"received": 310, "kind": "encoder", "source": "belt", "data": {"mm": 310}}
+{"received": 311, "kind": "parcel", "source": "beam", "data": {"id": "p12", "at_mm": 311, "length": 21, "commit_by": 546}}
+{"received": 390, "kind": "encoder", "source": "belt", "data": {"mm": 390}}
+{"received": 400, "kind": "encoder", "source": "belt", "data": {"mm": 400}}
+{"received": 403, "kind": "frame", "source": "top", "data": {"frame": "t33", "capture": 399, "cal": "top-v2", "expires": 510, "file": "frames/t32.pgm", "bytes": 245, "thumbnail_bytes": 32, "region_bytes": 75}}
+{"received": 454, "kind": "encoder", "source": "belt", "data": {"mm": 454}}
+{"received": 464, "kind": "encoder", "source": "belt", "data": {"mm": 464}}
+{"received": 465, "kind": "frame", "source": "side", "data": {"frame": "s22", "capture": 460, "cal": "side-v2", "expires": 518, "file": "frames/s21.pgm", "bytes": 265, "thumbnail_bytes": 28, "region_bytes": 64}}
+{"received": 511, "kind": "infer", "source": "edge-a", "data": {"id": "j12", "parcel": "p12", "frames": ["t33", "s22"], "label": "overlap", "confidence": 0.98}}
+{"received": 547, "kind": "divert_ack", "source": "diverter", "data": {"parcel": "p12", "action": "d12", "route": "B", "observed": 546}}
