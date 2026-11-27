@@ -1,0 +1,21 @@
+{"received": 0, "kind": "encoder", "source": "belt", "data": {"mm": 0}}
+{"received": 5, "kind": "parcel", "source": "beam", "data": {"id": "p10", "at_mm": 5, "length": 21, "commit_by": 257}}
+{"received": 12, "kind": "parcel", "source": "beam", "data": {"id": "p11", "at_mm": 12, "length": 23, "commit_by": 272}}
+{"received": 65, "kind": "encoder", "source": "belt", "data": {"mm": 65}}
+{"received": 88, "kind": "encoder", "source": "belt", "data": {"mm": 88}}
+{"received": 93, "kind": "frame", "source": "top", "data": {"frame": "t31", "capture": 90, "cal": "top-v1", "expires": 173, "file": "frames/t31.pgm", "bytes": 245, "thumbnail_bytes": 32, "region_bytes": 75}}
+{"received": 100, "kind": "frame", "source": "top", "data": {"frame": "t32", "capture": 95, "cal": "top-v1", "expires": 160, "file": "frames/t32.pgm", "bytes": 245, "thumbnail_bytes": 32, "region_bytes": 75}}
+{"received": 124, "kind": "encoder", "source": "belt", "data": {"mm": 115}}
+{"received": 143, "kind": "link", "source": "link", "data": {"bytes_per_ms": 2}}
+{"received": 146, "kind": "encoder", "source": "belt", "data": {"mm": 115}}
+{"received": 159, "kind": "frame", "source": "side", "data": {"frame": "s19", "capture": 154, "cal": "side-v1", "expires": 220, "file": "frames/s19.pgm", "bytes": 265, "thumbnail_bytes": 28, "region_bytes": 64}}
+{"received": 165, "kind": "encoder", "source": "belt", "data": {"mm": 134}}
+{"received": 180, "kind": "encoder", "source": "belt", "data": {"mm": 151}}
+{"received": 186, "kind": "frame", "source": "side", "data": {"frame": "s20", "capture": 180, "cal": "side-v1", "expires": 228, "file": "frames/s20.pgm", "bytes": 265, "thumbnail_bytes": 28, "region_bytes": 64}}
+{"received": 193, "kind": "calibration", "source": "desk", "data": {"top": "top-v2", "side": "side-v2", "effective": 190}}
+{"received": 197, "kind": "frame", "source": "side", "data": {"frame": "s21", "capture": 192, "cal": "side-v2", "expires": 252, "file": "frames/s21.pgm", "bytes": 265, "thumbnail_bytes": 28, "region_bytes": 64}}
+{"received": 200, "kind": "edge_status", "source": "edge-a", "data": {"busy_until": 253}}
+{"received": 232, "kind": "infer", "source": "edge-b", "data": {"id": "j2", "parcel": "p10", "frames": ["t31", "s20"], "label": "overlap", "confidence": 0.94}}
+{"received": 261, "kind": "divert_ack", "source": "diverter", "data": {"parcel": "p10", "action": "d10", "route": "B", "observed": 259}}
+{"received": 280, "kind": "infer", "source": "edge-a", "data": {"id": "j1", "parcel": "p10", "frames": ["t32"], "label": "standard", "confidence": 0.98}}
+{"received": 285, "kind": "divert_ack", "source": "diverter", "data": {"parcel": "p11", "action": "d11", "route": "M", "observed": 264}}

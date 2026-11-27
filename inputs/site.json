@@ -1,0 +1,82 @@
+{
+  "positions": {
+    "top": 80,
+    "side": 140,
+    "diverter": 240
+  },
+  "cameras": {
+    "top": {
+      "offset": [
+        -4,
+        3
+      ],
+      "delay": 3
+    },
+    "side": {
+      "offset": [
+        -3,
+        5
+      ],
+      "delay": 5
+    }
+  },
+  "pairs": [
+    [
+      "top-v1",
+      "side-v1"
+    ],
+    [
+      "top-v2",
+      "side-v2"
+    ]
+  ],
+  "labels": {
+    "standard": {
+      "views": [
+        "top"
+      ],
+      "route": "A"
+    },
+    "overlap": {
+      "views": [
+        "top",
+        "side"
+      ],
+      "route": "B"
+    }
+  },
+  "manual": "M",
+  "edge": {
+    "edge-a": {
+      "slots": 1,
+      "accepts": [
+        "top-v1",
+        "top-v2",
+        "side-v1",
+        "side-v2"
+      ],
+      "runtime": [
+        12,
+        65
+      ]
+    },
+    "edge-b": {
+      "slots": 1,
+      "accepts": [
+        "top-v1",
+        "side-v1"
+      ],
+      "runtime": [
+        20,
+        35
+      ]
+    }
+  },
+  "files": {
+    "frames/t31.pgm": "db7b37b56357424004c7cbd8ceabf0e4447a26ca4dcc26cef599c1007bb4979b",
+    "frames/t32.pgm": "fcc9e49718d5ceeca9758f6723fac155b4c7b89d0fcd6d63836f9fdb52ebb50e",
+    "frames/s19.pgm": "a422aed6538e656d09e094175cc14dc0c41f74eb85543cd2763464189629e588",
+    "frames/s20.pgm": "63e5df4b63a27e6ed19e8c78a6dc3d9454cdd172af445f1e35ab8d9d11a7f17f",
+    "frames/s21.pgm": "e0641d38dad19d4ca3ac679edac8966ed5bd288654f7ad55aa1e225840e4204a"
+  }
+}
